@@ -1,0 +1,4 @@
+/home/vboxuser/lab2/build-ninja/CMakeFiles/calculator.dir
+/home/vboxuser/lab2/build-ninja/CMakeFiles/app.dir
+/home/vboxuser/lab2/build-ninja/CMakeFiles/edit_cache.dir
+/home/vboxuser/lab2/build-ninja/CMakeFiles/rebuild_cache.dir
